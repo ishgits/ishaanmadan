@@ -1,5 +1,5 @@
 // Enable when the supplied photo is committed to public/assets/astro-on-tap.jpg.
-export const hasEventPhoto = false;
+export const hasEventPhoto = true;
 
 export const astroOnTap = {
   title: 'What makes matter come alive?',
